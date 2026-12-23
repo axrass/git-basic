@@ -1,1 +1,0 @@
-Ini Tugas pertama VCS
