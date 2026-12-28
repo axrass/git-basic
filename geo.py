@@ -1,2 +1,2 @@
-nama="John Doe"
+nama="John Cena"
 print(f"Hello, {nama}!")
